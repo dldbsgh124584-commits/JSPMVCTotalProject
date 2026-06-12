@@ -79,7 +79,7 @@ public class SeoulModel {
 	    	String tno=request.getParameter("tno");
 	    	Map map=new HashMap();
 	    	map.put("no",Integer.parseInt(no));
-	    	map.put("tno",table[Integer.parseInt(tno)]);
+	    	map.put("table",table[Integer.parseInt(tno)]);
 	    	SeoulVO vo=SeoulDAO.seoulDetailData(map);
 	    	// JSP로 전송
 	    	request.setAttribute("vo", vo);
